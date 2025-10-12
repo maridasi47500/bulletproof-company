@@ -15,3 +15,4 @@ $ sh mysite.sh
 - visit http://localhost:8080
 # bulletproof-company
 # bulletproof-company
+![alt text](company1.png) 
