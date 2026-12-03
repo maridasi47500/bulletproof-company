@@ -1,5 +1,5 @@
 - bienvenue à bulletproof company
-
+- des gens font partie d'une entreprise et font le projet ensemble/sport
 - pour s'inscrire il faut un facebook token 
 ```
 $ python3 addcountry.py
